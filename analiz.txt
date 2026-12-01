@@ -285,3 +285,46 @@ METİN:
 USDJPY bankalararası takasta zayıf kalıyor (Şükran Günü sebebiyle).
 
 159.05 - 159.60 arası gün bitene dek belli seviyelerde git gel yapabilir; ciddi bir yön beklentisi günlük vadede yok.
+
+---
+TARİH: 01.12.2026
+UZMAN: Çağla Saygın
+UNVAN: VIP Uzman
+SEMBOL: DAX
+GÖRÜŞ: Nötr
+DESTEK: 25.396 / 25.277 / 25.142
+DİRENÇ: 25.619 / 25.738 / 25.873
+GÖRSEL: analiz/dax-0112.jpg
+BAŞLIK: 🇩🇪 DAX — 25.619 üzerinde tutunma 25.738 / 25.873'ü gündeme getirebilir
+METİN:
+DAXEUR.x | 25507.60 | +%0.18
+
+Piyasanın %3,8 olarak öngördüğü Euro Bölgesi yıllık enflasyonunun %3,7 seviyesinde gerçekleşmesi, faiz artışlarına ilişkin beklentilerin yumuşamasına katkı sağlayabilir. Avrupa kapanışına doğru 25619 bölgesinin üzerinde tutunma sağlanırsa 25738 / 25873 seviyelerine doğru yükseliş devam edebilir. Buna karşılık enerji maliyetleri ve büyüme risklerinin yeniden gündeme gelmesiyle 25396 altında 25277 / 25142 bölgeleri değerlendirilebilir.
+
+---
+TARİH: 01.12.2026
+UZMAN: Çağla Saygın
+UNVAN: VIP Uzman
+SEMBOL: NDXUSD
+GÖRÜŞ: Nötr
+DESTEK: 27.029 / 26.902 / 26.757
+DİRENÇ: 27.271 / 27.398 / 27.543
+GÖRSEL: analiz/ndx-0112.jpg
+BAŞLIK: 🖥️ NDXUSD — 27.029 üzerinde kalış önemli, yönü ABD verileri belirleyecek
+METİN:
+NDXUSD.x | 27150.12 | +%0.52
+
+Endekste mevcut kazanımların korunması açısından 27029 bölgesinin üzerinde kalınması önemli görünüyor. Yapay zekâ tabanlı uygulamalarda artan rekabetin teknoloji yatırımlarına yönelik beklentileri desteklemesiyle 27271 üzerinde 27398 / 27543 seviyelerine hareket görülebilir. ABD açılışına doğru takip edilecek imalat PMI, ISM ve JOLTS verilerinin risk algısını bozması durumunda 27029 altında 26902 / 26757 bölgelerine satışlar hızlanabilir.
+
+---
+TARİH: 01.12.2026
+UZMAN: Çağla Saygın
+UNVAN: VIP Uzman
+SEMBOL: XAUUSD
+GÖRÜŞ: Nötr
+DESTEK: 3.595 / 3.547 / 3.489
+DİRENÇ: 3.683 / 3.731 / 3.789
+GÖRSEL: analiz/xau-0112.jpg
+BAŞLIK: 🟡 XAUUSD — 3.683 üzerine yerleşme 3.731 / 3.789'u açabilir, 3.595 kritik destek
+METİN:
+Diplomatik çözüm konusunda İran'dan gelen olumsuz mesajlar, yatırımcıların altın üzerinden risklerini dengeleme eğilimini güçlendirebilir. Fiyatın 3683 bölgesine yerleşmesi durumunda 3731 / 3789 seviyelerine doğru yükseliş alanı oluşabilir. ABD imalat ve istihdam talebi göstergelerinin dolar lehine bir tablo ortaya koyması halinde 3595 desteğinin kaybedilmesi, 3547 / 3489 bölgelerine geri çekilmeyi beraberinde getirebilir.
